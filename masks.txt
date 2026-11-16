@@ -2,3 +2,4 @@ cipher sheet
 deepweb alchemist
 quantum breach
 neon voyager
+paper lantern
